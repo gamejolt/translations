@@ -6898,11 +6898,11 @@ msgstr ""
 
 #: app/modules/dash.js:4172
 msgid "Are you sure you want to remove this key group? All keys within this key group will be invalidated. Any access that users may have gained from these keys will be revoked. This can not be reversed."
-msgstr ""
+msgstr "Είστε βέβαιοι ότι θέλετε να καταργήσετε αυτήν την ομάδα κλειδιών; Όλα τα κλειδιά εντός αυτής της ομάδας κλειδιών θα ανακληθούν. Οποιαδήποτε πρόσβαση που ενδέχεται να έχουν αποκτήσει οι χρήστες από αυτά τα κλειδιά θα ανακληθεί. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί."
 
 #: app/modules/dash.js:4196
 msgid "Are you sure you want to remove this key? This will revoke this key's access, or anyone that has claimed this key. This can not be reversed."
-msgstr ""
+msgstr "Είστε βέβαιοι ότι θέλετε να καταργήσετε αυτό το κλειδί; Αυτό θα ανακαλέσει την πρόσβαση αυτού του κλειδιού, καθώς και οποιουδήποτε το έχει διεκδικήσει. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί."
 
 #: app/components/forms/dashboard/financials/managed-account/dob.html:24
 msgid "August"
@@ -7596,7 +7596,7 @@ msgstr ""
 
 #: app/components/forms/dashboard/game/dev-stage-selector/confirm.html:32
 msgid "Any public packages/builds for your game will be hidden while your game page is devlog-only."
-msgstr ""
+msgstr "Οποιαδήποτε δημόσια πακέτα ή builds για το παιχνίδι σας θα είναι κρυφά όσο η σελίδα του παιχνιδιού σας είναι αποκλειστικά για devlog."
 
 #: app/views/dashboard/main/overview/overview.html:197
 msgid "Are you a developer? Add your free or commercial game to the site!"
@@ -7618,17 +7618,17 @@ msgstr ""
 
 #: app/modules/dash.js:4641
 msgid "Are you sure you want to remove this package? All of the releases and builds it contains will be removed as well."
-msgstr ""
+msgstr "Είστε βέβαιοι ότι θέλετε να καταργήσετε αυτό το πακέτο; Όλες οι εκδόσεις και τα builds που περιέχει θα καταργηθούν επίσης."
 
 #: app/app.js:2587
 #: tmp/rollup/app.js:2572
 msgid "Are you sure you want to remove this post?"
-msgstr ""
+msgstr "Είστε σίγουροι ότι θέλετε να καταργήσετε αυτήν την ανάρτηση;"
 
 #: app/modules/dash.js:177
 #: tmp/rollup/dash.js:174
 msgid "Are you sure you want to remove your game header?"
-msgstr ""
+msgstr "Είστε σίγουροι ότι θέλετε να καταργήσετε την κεφαλίδα του παιχνιδιού σας;"
 
 #: app/modules/dash.js:595
 #: tmp/rollup/dash.js:592
@@ -7677,7 +7677,7 @@ msgstr ""
 
 #: app/components/forms/dashboard/game/game.html:36
 msgid "Choose the stage of development that your game is currently in. You are able to change your development stage at any point."
-msgstr ""
+msgstr "Επιλέξτε το στάδιο ανάπτυξης στο οποίο βρίσκεται αυτήν τη στιγμή το παιχνίδι σας. Μπορείτε να αλλάξετε το στάδιο ανάπτυξης ανά πάσα στιγμή."
 
 #: lib/gj-lib-client/components/form/upload-control/upload-control.html:63
 msgid "Clear File"
