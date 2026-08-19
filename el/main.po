@@ -5442,12 +5442,12 @@ msgstr "Φόρτωση..."
 #: app/app.js:17559
 #: checkout/app.js:2303
 msgid "Louisiana"
-msgstr ""
+msgstr "Λουιζιάνα"
 
 #: app/app.js:17409
 #: checkout/app.js:2153
 msgid "Luxembourg"
-msgstr ""
+msgstr "Λουξεμβούργο"
 
 #: app/app.js:17410
 #: checkout/app.js:2154
@@ -5518,7 +5518,7 @@ msgstr ""
 #: app/app.js:17561
 #: checkout/app.js:2305
 msgid "Maryland"
-msgstr ""
+msgstr "Μέριλαντ"
 
 #: app/app.js:17562
 #: checkout/app.js:2306
@@ -5562,22 +5562,22 @@ msgstr "Μικρότερη πληρωμή"
 #: app/app.js:17564
 #: checkout/app.js:2308
 msgid "Minnesota"
-msgstr ""
+msgstr "Μινεσότα"
 
 #: app/app.js:17565
 #: checkout/app.js:2309
 msgid "Mississippi"
-msgstr ""
+msgstr "Μισισιπής"
 
 #: app/app.js:17566
 #: checkout/app.js:2310
 msgid "Missouri"
-msgstr ""
+msgstr "Μιζούρι"
 
 #: app/app.js:17425
 #: checkout/app.js:2169
 msgid "Moldova"
-msgstr ""
+msgstr "Μολδαβία"
 
 #: app/app.js:17426
 #: checkout/app.js:2170
@@ -5606,22 +5606,22 @@ msgstr "Μηνιαία"
 #: app/app.js:17429
 #: checkout/app.js:2173
 msgid "Montserrat"
-msgstr ""
+msgstr "Μοντσεράτ"
 
 #: app/app.js:17430
 #: checkout/app.js:2174
 msgid "Morocco"
-msgstr ""
+msgstr "Μαρόκο"
 
 #: app/app.js:17431
 #: checkout/app.js:2175
 msgid "Mozambique"
-msgstr ""
+msgstr "Μοζαμβίκη"
 
 #: app/app.js:17432
 #: checkout/app.js:2176
 msgid "Myanmar"
-msgstr ""
+msgstr "Μιανμάρ"
 
 #: checkout/components/forms/payment/payment.html:41
 #: checkout/components/forms/payment/payment.html:45
@@ -5750,22 +5750,22 @@ msgstr "Κανένα"
 #: app/app.js:17443
 #: checkout/app.js:2187
 msgid "Norfolk Island"
-msgstr ""
+msgstr "Νησί Νόρφολκ"
 
 #: app/app.js:17574
 #: checkout/app.js:2318
 msgid "North Carolina"
-msgstr ""
+msgstr "Βόρεια Καρολίνα"
 
 #: app/app.js:17575
 #: checkout/app.js:2319
 msgid "North Dakota"
-msgstr ""
+msgstr "Βόρεια Ντακότα"
 
 #: app/app.js:17444
 #: checkout/app.js:2188
 msgid "North Korea"
-msgstr ""
+msgstr "Βόρεια Κορέα"
 
 #: app/app.js:17445
 #: app/app.js:17595
@@ -5838,7 +5838,7 @@ msgstr "Ανήκουν"
 #: app/components/shell/nav-pane/nav-pane.html:112
 #: app/views/library/library.html:28
 msgid "Owned Games"
-msgstr ""
+msgstr "Παιχνίδια που έχω"
 
 #: app/views/dashboard/analytics/analytics.html:28
 msgid "Package"
@@ -5891,7 +5891,7 @@ msgstr ""
 #: app/views/dashboard/account/account.html:49
 #: app/views/dashboard/account/mobile-nav.html:24
 msgid "Password"
-msgstr ""
+msgstr "παρασύνθημα"
 
 #: app/components/forms/dashboard/game/package/package.html:90
 #: app/views/dashboard/developer/games/manage/game/packages/list/list.html:77
@@ -5961,7 +5961,7 @@ msgstr "Τιμή"
 
 #: app/views/dashboard/developer/games/manage/game/packages/list/list.html:63
 msgid "Primary Package"
-msgstr ""
+msgstr "Πρωτεύον πακέτο"
 
 #: lib/gj-lib-client/components/game/package/card/payment-form.html:263
 msgid "Proceed to PayPal"
@@ -6011,7 +6011,7 @@ msgstr "Επιστράφηκε"
 
 #: app/views/dashboard/analytics/analytics.html:39
 msgid "Release"
-msgstr ""
+msgstr "Ελευθέρωση"
 
 #: checkout/components/forms/payment/payment.html:98
 msgid "Remember card?"
@@ -6270,11 +6270,11 @@ msgstr ""
 
 #: app/views/dashboard/main/purchases/view/view.html:86
 msgid "Summary"
-msgstr ""
+msgstr "περίληψη"
 
 #: app/views/discover/games/view/overview/_game.html:208
 msgid "Supporters"
-msgstr ""
+msgstr "Υποστηρικτές"
 
 #: app/app.js:17494
 #: checkout/app.js:2238
@@ -6330,7 +6330,7 @@ msgstr ""
 
 #: app/views/dashboard/main/purchases/view/view.html:95
 msgid "Tax"
-msgstr ""
+msgstr "φορολογώ"
 
 #: app/app.js:17583
 #: checkout/app.js:2327
@@ -6377,7 +6377,7 @@ msgstr "Αυτά είναι τα παιχνίδια που σας ανήκουν
 
 #: app/components/shell/account-popover/account-popover.html:74
 msgid "These are your available funds to either buy games with or withdraw."
-msgstr ""
+msgstr "Αυτά είναι τα διαθέσιμα χρήματά σας, τα οποία μπορείτε είτε να χρησιμοποιήσετε για να αγοράσετε παιχνίδια είτε να κάνετε ανάληψη."
 
 #: app/components/forms/dashboard/game/package/package.html:91
 msgid "They will be able to pay $0 or more. They set the price."
@@ -6393,7 +6393,7 @@ msgstr "Αυτό είναι το πρωτεύον πακέτο."
 
 #: app/views/dashboard/main/purchases/view/view.html:16
 msgid "This order was refunded on {{ date }}."
-msgstr ""
+msgstr "Για αυτήν την παραγγελία έγινε επιστροφή χρημάτων στις {{ date }}."
 
 #: app/app.js:17504
 #: checkout/app.js:2248
@@ -6412,7 +6412,7 @@ msgstr ""
 
 #: app/views/dashboard/main/purchases/view/view.html:101
 msgid "Total"
-msgstr ""
+msgstr "συμποσούμαι"
 
 #: app/app.js:17507
 #: checkout/app.js:2251
@@ -6530,15 +6530,15 @@ msgstr ""
 #: app/views/discover/games/view/overview/_game.html:125
 #: app/views/discover/games/view/view.html:11
 msgid "View Analytics"
-msgstr ""
+msgstr "Προβολή Αναλυτικών Στοιχείων"
 
 #: app/components/discover/home/featured/hero.html:53
 msgid "View Game"
-msgstr ""
+msgstr "Προβολή παιχνιδιού"
 
 #: app/views/dashboard/developer/games/manage/game/overview/overview.html:147
 msgid "View Game Analytics"
-msgstr ""
+msgstr "Προβολή αναλυτικών στοιχείων παιχνιδιού"
 
 #: app/modules/dash.js:4074
 msgid "View Order: #{{ orderId }}"
@@ -6546,7 +6546,7 @@ msgstr "Δείτε Παρ.:#{{ orderId }}"
 
 #: app/modules/dash.js:3447
 msgid "Views"
-msgstr ""
+msgstr "Προβολές"
 
 #: app/app.js:17587
 #: checkout/app.js:2331
@@ -6658,11 +6658,11 @@ msgstr ""
 #: lib/gj-lib-client/components/game/package/card/payment-form.html:109
 #: lib/gj-lib-client/components/game/package/card/payment-form.html:283
 msgid "You do not have enough funds in your Wallet for this order."
-msgstr ""
+msgstr "Δεν έχετε αρκετά χρήματα στο Πορτοφόλι σας για αυτήν την παραγγελία."
 
 #: app/views/library/collection/collection.html:128
 msgid "You don't own any games yet. Go buy some!"
-msgstr ""
+msgstr "Δεν έχεις ακόμα κανένα παιχνίδι στην κατοχή σου. Πήγαινε να αγοράσεις μερικά!"
 
 #: app/components/forms/dashboard/financials/financials.html:22
 #: app/components/forms/dashboard/financials/financials.html:61
@@ -6684,7 +6684,7 @@ msgstr ""
 
 #: app/components/forms/dashboard/financials/financials.html:13
 msgid "Your account is ready to sell games on Game Jolt! You can set additional options below."
-msgstr ""
+msgstr "Ο λογαριασμός σας είναι έτοιμος για την πώληση παιχνιδιών στο Game Jolt! Μπορείτε να ορίσετε επιπλέον επιλογές παρακάτω."
 
 #: app/app.js:11978
 #: app/components/game/collection/grid/grid.html:25
@@ -6721,11 +6721,11 @@ msgstr "Ταχ. Κώδικας"
 
 #: app/views/discover/games/view/overview/_game.html:397
 msgid "Comments Disabled"
-msgstr ""
+msgstr "Σχόλια απενεργοποιήθηκαν"
 
 #: app/views/discover/games/view/overview/_game.html:398
 msgid "Comments have been disabled for this game."
-msgstr ""
+msgstr "Τα σχόλια έχουν απενεργοποιηθεί για αυτό το παιχνίδι."
 
 #: app/views/dashboard/developer/games/manage/game/_nav.html:16
 #: app/views/discover/games/view/overview/_devlog.html:97
@@ -6748,11 +6748,11 @@ msgstr "Ακολουθάτε"
 
 #: app/components/game/collection/grid/grid.html:50
 msgid "Here are the games this person owns."
-msgstr ""
+msgstr "Εδώ είναι τα παιχνίδια που έχει αυτό το άτομο."
 
 #: app/components/score/overview/overview.html:166
 msgid "Latest Scores"
-msgstr ""
+msgstr "Πρόσφατες βαθμολογίες"
 
 #: app/views/discover/games/view/overview/_game.html:50
 msgid "Rate Game"
@@ -6777,7 +6777,7 @@ msgstr "Η βαθμολογία σας"
 
 #: app/app.js:25554
 msgid "Downloadable File"
-msgstr ""
+msgstr "Αρχείο προς λήψη"
 
 #: app/app.js:25564
 msgid "Flash Web Playable"
@@ -6898,11 +6898,11 @@ msgstr ""
 
 #: app/modules/dash.js:4172
 msgid "Are you sure you want to remove this key group? All keys within this key group will be invalidated. Any access that users may have gained from these keys will be revoked. This can not be reversed."
-msgstr ""
+msgstr "Είστε βέβαιοι ότι θέλετε να καταργήσετε αυτήν την ομάδα κλειδιών; Όλα τα κλειδιά εντός αυτής της ομάδας κλειδιών θα ανακληθούν. Οποιαδήποτε πρόσβαση που ενδέχεται να έχουν αποκτήσει οι χρήστες από αυτά τα κλειδιά θα ανακληθεί. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί."
 
 #: app/modules/dash.js:4196
 msgid "Are you sure you want to remove this key? This will revoke this key's access, or anyone that has claimed this key. This can not be reversed."
-msgstr ""
+msgstr "Είστε βέβαιοι ότι θέλετε να καταργήσετε αυτό το κλειδί; Αυτό θα ανακαλέσει την πρόσβαση αυτού του κλειδιού, καθώς και οποιουδήποτε το έχει διεκδικήσει. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί."
 
 #: app/components/forms/dashboard/financials/managed-account/dob.html:24
 msgid "August"
@@ -7596,7 +7596,7 @@ msgstr ""
 
 #: app/components/forms/dashboard/game/dev-stage-selector/confirm.html:32
 msgid "Any public packages/builds for your game will be hidden while your game page is devlog-only."
-msgstr ""
+msgstr "Οποιαδήποτε δημόσια πακέτα ή builds για το παιχνίδι σας θα είναι κρυφά όσο η σελίδα του παιχνιδιού σας είναι αποκλειστικά για devlog."
 
 #: app/views/dashboard/main/overview/overview.html:197
 msgid "Are you a developer? Add your free or commercial game to the site!"
@@ -7618,17 +7618,17 @@ msgstr ""
 
 #: app/modules/dash.js:4641
 msgid "Are you sure you want to remove this package? All of the releases and builds it contains will be removed as well."
-msgstr ""
+msgstr "Είστε βέβαιοι ότι θέλετε να καταργήσετε αυτό το πακέτο; Όλες οι εκδόσεις και τα builds που περιέχει θα καταργηθούν επίσης."
 
 #: app/app.js:2587
 #: tmp/rollup/app.js:2572
 msgid "Are you sure you want to remove this post?"
-msgstr ""
+msgstr "Είστε σίγουροι ότι θέλετε να καταργήσετε αυτήν την ανάρτηση;"
 
 #: app/modules/dash.js:177
 #: tmp/rollup/dash.js:174
 msgid "Are you sure you want to remove your game header?"
-msgstr ""
+msgstr "Είστε σίγουροι ότι θέλετε να καταργήσετε την κεφαλίδα του παιχνιδιού σας;"
 
 #: app/modules/dash.js:595
 #: tmp/rollup/dash.js:592
@@ -7677,7 +7677,7 @@ msgstr ""
 
 #: app/components/forms/dashboard/game/game.html:36
 msgid "Choose the stage of development that your game is currently in. You are able to change your development stage at any point."
-msgstr ""
+msgstr "Επιλέξτε το στάδιο ανάπτυξης στο οποίο βρίσκεται αυτήν τη στιγμή το παιχνίδι σας. Μπορείτε να αλλάξετε το στάδιο ανάπτυξης ανά πάσα στιγμή."
 
 #: lib/gj-lib-client/components/form/upload-control/upload-control.html:63
 msgid "Clear File"
